@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Storage Copy",
+  "version": "0.1.0",
+  "description": "Copies chosen localStorage entries from a source origin's open tab into the current tab.",
+  "action": {
+    "default_title": "Storage Copy",
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "scripting",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ]
+}
